@@ -22,7 +22,7 @@ def calc_uptime(born: datetime.date) -> str:
     if months < 0:
         years -= 1
         months += 12
-    return f"{years} years, {months} months (Born 10 Aug 2007)"
+    return f"{years} years, {months} months"
 
 
 def get_image_data_uri(path: str) -> str:
