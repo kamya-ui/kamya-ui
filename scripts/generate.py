@@ -251,7 +251,7 @@ def build_svg(uptime: str, weather: str, stats: dict, room_uri: str) -> str:
 
 def main():
     os.makedirs(os.path.dirname(OUTPUT_SVG_PATH), exist_ok=True)
-    uptime = calc_uptime(BIRTHDATE)
+    uptime = calc_uptime()
     weather = fetch_weather()
     stats = fetch_github_stats()
     room_uri = get_image_data_uri(ROOM_IMAGE_PATH)
