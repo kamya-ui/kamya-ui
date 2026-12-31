@@ -33,7 +33,7 @@
 
   <!-- Left Bottom Live Strip -->
   <rect x="18" y="394" width="490" height="56" rx="8" fill="#181c26" stroke="#2d333b" stroke-width="1" />
-  <text x="32" y="416" class="mono" fill="#e6edf3" font-size="12">Kolkata, India · 75°F Smoky haze</text>
+  <text x="32" y="416" class="mono" fill="#e6edf3" font-size="12">Kolkata, India · 65°F Haze</text>
   <text x="32" y="436" class="mono muted">Last Commit: <tspan fill="#cbd5e1">feat: update cozy retro room</tspan> · 2d ago</text>
   <line x1="342" y1="404" x2="342" y2="442" stroke="#2d333b" stroke-width="1" />
   <rect x="356.0" y="402.0" width="8.5" height="8.5" rx="2" fill="#0e4429" />
