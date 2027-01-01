@@ -33,7 +33,7 @@
 
   <!-- Left Bottom Live Strip -->
   <rect x="18" y="394" width="490" height="56" rx="8" fill="#181c26" stroke="#2d333b" stroke-width="1" />
-  <text x="32" y="416" class="mono" fill="#e6edf3" font-size="12">Kolkata, India · 69°F Smoky haze</text>
+  <text x="32" y="416" class="mono" fill="#e6edf3" font-size="12">Kolkata, India · 59°F Smoky haze</text>
   <text x="32" y="436" class="mono muted">Last Commit: <tspan fill="#cbd5e1">feat: update cozy retro room</tspan> · 4d ago</text>
   <line x1="342" y1="404" x2="342" y2="442" stroke="#2d333b" stroke-width="1" />
   <rect x="356.0" y="402.0" width="8.5" height="8.5" rx="2" fill="#0e4429" />
@@ -129,6 +129,6 @@
   <!-- Bottom Stats Pill -->
   <rect x="255" y="484" width="590" height="36" rx="8" fill="#141821" stroke="#30363d" stroke-width="1.2" />
   <text x="550" y="507" class="mono" fill="#c9d1d9" font-size="12.5" text-anchor="middle">
-    [ Repos: 6 ]  ·  [ Followers: 1 ]  ·  [ Stars: 0 ]  ·  [ Kolkata, IN ]
+    [ Repos: 7 ]  ·  [ Followers: 1 ]  ·  [ Stars: 0 ]  ·  [ Kolkata, IN ]
   </text>
 </svg>
